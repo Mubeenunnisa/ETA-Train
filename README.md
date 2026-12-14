@@ -2,7 +2,7 @@
 ### Dynamic Train Arrival Prediction & Delay Recovery System
 
 <p align="center">
-  Smart Automation · Team Tech Sprints · Team ID 141310
+  Smart Automation
 </p>
 
 <p align="center">
@@ -474,6 +474,6 @@ The current version continues to reuse the railway track data from the first pro
 
   <br/>
 
-  Team Tech Sprints · Team ID 141310 · SIH26028
+  Team Tech Sprints
 
 </p>
