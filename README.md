@@ -471,9 +471,6 @@ The current version continues to reuse the railway track data from the first pro
   *Predicting Beyond the Current Delay.*
 
   <br/><br/>
-
   <br/>
-
   Team Tech Sprints
-
 </p>
