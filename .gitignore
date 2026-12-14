@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.claude/
+.env
+
+# Built locally (see README): the run history database and the trained model
+data/trackpulse.db*
+data/model.joblib
+data/raw/
+runs.db
+data/models.json
+data/state.key
+state/
